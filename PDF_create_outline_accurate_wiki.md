@@ -27,18 +27,22 @@ python PDF_create_outline_accurate.py [-h] [-r] [-ap ADJUST_PAGE] text_file_path
 Add bookmarks to a PDF file based on a text file.
 
 positional arguments:
-> text_file_path        
+> text_file_path
 >> - Path to the text file containing bookmarks and page numbers.
-> pdf_file_path         
+
+> pdf_file_path
 >> - Path to the PDF file to which bookmarks will be added.
-> output_pdf_path       
+
+> output_pdf_path
 >> - Path to save the modified PDF file with bookmarks.
 
 options:
 > -h, --help            
 >> - show this help message and exit
+
 > -r, --replace         
 >> - Replace the original file and rename the new file to the original name
+
 > -ap ADJUST_PAGE, --adjust_page ADJUST_PAGE
 >> - Adjust the placing of the outline based on pdf paging.
 
