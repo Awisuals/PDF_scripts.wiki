@@ -24,11 +24,17 @@ python PDF_prefix-and-replace-whitespace.py [-h] folder_path prefix
 Rename all PDFs in a folder with a specified prefix and replace spaces with underscores.
 
 positional arguments:
-  folder_path  Path to the folder containing the PDF files.
-  prefix       Prefix to add to the PDF files. Should be of the form ''myPrefix_''.
+
+> folder_path  
+>> Path to the folder containing the PDF files.
+
+> prefix       
+>> Prefix to add to the PDF files. Should be of the form ''myPrefix_''.
 
 options:
-  -h, --help   show this help message and exit
+
+>-h, --help
+>>show this help message and exit
 
 ## Example
 Before running the script:
