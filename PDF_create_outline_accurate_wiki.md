@@ -1,62 +1,44 @@
+# PDF Create Outline Tool Wiki
 
-# PDF Bookmark Adder
-
-## Description
-This script allows you to automatically add hierarchical bookmarks to a PDF document. It reads a specially formatted text file containing bookmark names, their target page numbers, and indentation levels to structure the bookmarks hierarchically within the PDF.
+## Overview
+This tool is designed for creating PDF outlines (bookmarks) by accurately parsing a text file that lists bookmarks, their target page numbers, and indentation levels. It provides a convenient way to enhance PDF navigation and organization.
 
 ## Features
-- Parses a text file for bookmarks and associated page numbers.
-- Supports hierarchical bookmarks based on indentation.
-- Adjusts bookmark page numbers based on a given offset.
-- Can replace the original PDF with the modified one or save as a new file.
+- Parses bookmark information from a text file.
+- Supports indentation levels for hierarchical bookmark structure.
+- Adjusts page numbers based on a given offset.
+- Adds parsed bookmarks to a PDF file using the PyMuPDF library.
 
 ## Requirements
 - Python 3.x
-- PyMuPDF (fitz)
-
-## Installation
-Ensure Python 3.x is installed on your system. Then, install PyMuPDF using pip:
-
-```bash
-pip install PyMuPDF
-```
+- PyMuPDF (fitz) library
+- argparse module (for command-line interface)
 
 ## Usage
+1. Ensure you have Python 3.x and the PyMuPDF library installed.
+2. Prepare a text file with your bookmarks formatted as follows: each line represents a bookmark with its page number and title, separated by indentation levels for hierarchy.
+3. Run the script from the command line with the required arguments: the path to the PDF file, the path to the bookmarks text file, and an optional page adjustment value.
 
-### Basic Command
-```bash
-python PDF_create_outline_accurate.py <text_file_path> <pdf_file_path> <output_pdf_path>
+Example command:
 ```
-
-### Arguments
-- `text_file_path`: Path to the text file containing the bookmarks and page numbers.
-- `pdf_file_path`: Path to the PDF file to which bookmarks will be added.
-- `output_pdf_path`: Path where the modified PDF file will be saved.
-- `-r` or `--replace`: (Optional) Replace the original PDF file with the modified one.
-- `-ap` or `--adjust_page`: (Optional) Adjust the placement of bookmarks based on PDF paging. Default is 1.
-
-### Text File Format
-The text file should contain one bookmark per line, formatted as follows:
+python PDF_create_outline_accurate.py -pdf your_pdf_file.pdf -bookmarks your_bookmarks.txt -adjust 1
 ```
-Bookmark Name;Page Number
-```
-Indentation (spaces or tabs) at the beginning of each line indicates the bookmark hierarchy level.
 
 ## Example
-
-Given a text file `bookmarks.txt` with the following content:
-
+Text file format:
 ```
-Chapter 1;1
-  Section 1.1;2
-Chapter 2;5
+Introduction;1
+    Chapter 1: Getting Started;2
+        Overview;3
+        Installation;4
+    Chapter 2: Advanced Topics;5
+        Deep Dive;6
 ```
 
-Run the script as follows:
-
-```bash
-python PDF_create_outline_accurate.py bookmarks.txt input.pdf output.pdf
-```
+## Troubleshooting
+- Ensure the text file is correctly formatted with the proper indentation.
+- Check that the PyMuPDF library is installed and up-to-date.
+- Verify the PDF and text file paths are correct.
 
 ## Author
 - Name: Antero Voutilainen
