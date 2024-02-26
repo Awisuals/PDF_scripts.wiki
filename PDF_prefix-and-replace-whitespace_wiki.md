@@ -18,8 +18,17 @@ This tool automates the process of renaming PDF files in a specified folder by a
 2. Place the script in a directory of your choice.
 3. Run the script from the command line, specifying the folder path containing the PDF files and the desired prefix. For example:
 ```bash
-python PDF_prefix-and-replace-whitespace.py --folder_path /path/to/pdf/folder --prefix new_
+python PDF_prefix-and-replace-whitespace.py [-h] folder_path prefix
 ```
+
+Rename all PDFs in a folder with a specified prefix and replace spaces with underscores.
+
+positional arguments:
+  folder_path  Path to the folder containing the PDF files.
+  prefix       Prefix to add to the PDF files. Should be of the form ''myPrefix_''.
+
+options:
+  -h, --help   show this help message and exit
 
 ## Example
 Before running the script:

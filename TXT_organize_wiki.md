@@ -21,7 +21,6 @@ Example usage in Python:
 ```python
 from TXT_organize import organize_and_output_final_text
 input_path = 'path/to/input_file.txt'
-output_path = 'path/to/output_file.txt'
 organize_and_output_final_text(input_path, output_path)
 ```
 

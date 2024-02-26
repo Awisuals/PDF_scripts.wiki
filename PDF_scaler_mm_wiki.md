@@ -20,8 +20,21 @@ This tool scales the content of PDF files to a specified size in millimeters, of
 
 Example command:
 ```bash
-python PDF_scaler_mm.py --source_pdf_path "source.pdf" --target_width_mm 210 --target_height_mm 297 --output_pdf_path "scaled.pdf"
+python PDF_scaler_mm.py [-h] (-f FILE | -d DIRECTORY) [--replace] width height
 ```
+
+Scale PDF content to a new size.
+
+positional arguments:
+  width                 Target width in millimeters.
+  height                Target height in millimeters.
+
+options:
+  -h, --help            show this help message and exit
+  -f FILE, --file FILE  Path to a single PDF file to be processed.
+  -d DIRECTORY, --directory DIRECTORY
+                        Path to a directory to process all PDF files within.
+  --replace             Delete the original PDF and replace it with the new file.
 
 ## Example
 To scale a PDF to A4 size, you would specify the target width as 210 mm and the height as 297 mm. The script adjusts the PDF content to fit these dimensions.
