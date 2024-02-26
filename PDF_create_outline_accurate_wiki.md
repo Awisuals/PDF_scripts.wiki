@@ -59,8 +59,8 @@ python PDF_create_outline_accurate.py bookmarks.txt input.pdf output.pdf
 ```
 
 ## Author
-- Name: [Your Name]
-- Contact: [Your Contact Information]
+- Name: Antero Voutilainen
+- Contact: antero.vouti@outlook.com
 
 ## License
-[Specify the license under which this script is released.]
+See License file.
